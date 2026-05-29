@@ -44,10 +44,10 @@ public class UnstableRate
 
     private static readonly Timing[] Timings =
     [
-        new() { windowStart = 0, windowEnd = 1, color = new Color(1.000f, 0.843f, 0.000f) }, // Critical (#ffd700)
-        new() { windowStart = 1, windowEnd = 3, color = new Color(1.000f, 0.647f, 0.000f) }, // Perfect (#ffa500)
-        new() { windowStart = 3, windowEnd = 6, color = new Color(1.000f, 0.078f, 0.576f) },  // Great (#ff1493)
-        new() { windowStart = 6, windowEnd = 9, color = new Color(0.000f, 0.502f, 0.000f) },  // Good (#008000)
+        new() { windowStart = 0, windowEnd = 1, color = new Color(0.133f, 0.712f, 0.851f) },
+        new() { windowStart = 1, windowEnd = 3, color = new Color(0.122f, 0.484f, 0.861f) },
+        new() { windowStart = 3, windowEnd = 6, color = new Color(0.102f, 0.731f, 0.078f) },
+        new() { windowStart = 6, windowEnd = 9, color = new Color(0.925f, 0.730f, 0.110f) },
     ];
     // The horizontal bands are a normal TAP timing reference, not a universal judgment table.
     private static readonly Material LineMaterial = new(Shader.Find("Sprites/Default"));
