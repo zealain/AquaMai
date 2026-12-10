@@ -253,8 +253,7 @@ public static class Shim
 
     public static readonly Action<bool> Set_GameManager_IsNormalMode = GameInfo.GameVersion < 25500 ? (_) => { } : (value) => { GameManager.IsNormalMode = value; };
     private static readonly Func<bool> IsKaleidxScopeModeGetter = GameInfo.GameVersion < 25000 ? () => false : () => GameManager.IsKaleidxScopeMode;
-    private static readonly Func<int> GetKaleidxScopeGateId = GameInfo.GameVersion is >= 25000 and < 26500 ? () => Singleton<KaleidxScopeManager>.Instance.gateId : () => 0;
-    public static int KaleidxScopeGateId => GetKaleidxScopeGateId();
+    public static int KaleidxScopeGateId => 0;
     public static bool IsKaleidxScopeMode => IsKaleidxScopeModeGetter();
 
     public static Action SetMaxTrack = Iife<Action>(() =>
